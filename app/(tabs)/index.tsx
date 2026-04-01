@@ -11,6 +11,25 @@ export default function App() {
       <Link href="/onboarding" className="mt-4 rounded bg-primary text-white p-4">Go to onboarding</Link>
       <Link href="/(auth)/sign-in" className="mt-4 rounded bg-primary text-white p-4">Go to signin</Link>
       <Link href="/(auth)/sign-up" className="mt-4 rounded bg-primary text-white p-4">Go to signup</Link>
+
+      <Link 
+        href={{
+          pathname: "/subscriptions/[id]",
+          params: {id: "spotify"},
+        }}
+        className="mt-4 rounded bg-primary text-white p-4"
+      >
+        spotify subscirption
+      </Link>
+      <Link 
+        href={{
+          pathname: "/subscriptions/[id]",
+          params: {id: "claude"},
+        }}
+        className="mt-4 rounded bg-primary text-white p-4"
+      >
+        claude subscription
+      </Link>
     </View>
   );
 }
